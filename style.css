@@ -1,0 +1,488 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img,
+video,
+iframe{
+    max-width:100%;
+    height:auto;
+}
+.phone-btn{
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 22px;
+    gap: 14px;
+    background-color: #9F0908;
+    border: 2px solid white;
+    border-radius: 10px;
+    color: white;
+    font-family: 'Raleway', sans-serif;
+    font-size: 24px;
+    text-decoration: none;
+}
+.phone-btn:hover {
+    background-color: #7c0706;
+}
+.phone-icon{
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+.logo{
+    width: 64px;
+    height: 64px;
+    left:90px;
+    top: 32px;
+}
+.step{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+.step img{
+    width: 128px;
+    height: auto;
+}
+.hero{
+    min-height:100vh;
+    min-height:100svh;
+    height:auto;
+    background-image: url(img/hero_bg.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center
+}
+.order-steps {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    margin-top: 64px;}
+.step h3 {
+    font-family: 'Economica', sans-serif;
+    font-size: 56px;
+    font-weight: bold;
+    text-align: center;
+}
+.menlog{
+    position:absolute;
+    top:0;
+    width:100%;
+    padding:40px;
+    display:flex;
+    justify-content:space-between;
+}
+.menu{
+    top: 32px;
+    right: 100px;
+    display: flex;
+    align-items: center;
+}
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 32px;
+    font-size: 24px;
+    font-family: 'Raleway', sans-serif;
+}
+.menu a:hover {          
+    text-decoration: underline;
+}
+.headline{ 
+    color: white;
+    font-size: 96px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: bold;
+}
+.hero1{
+    color: white;
+    font-size: 24px;
+    font-family: 'Raleway', sans-serif;
+}
+.how-to-order{
+    padding: 120px 0;
+    text-align: center;
+    font-weight: 700;
+    font-family:'Economica';
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+.our-menu{
+    background-image: url(img/section_our_menu_bg.jpg);
+    background-size: cover;
+    background-position: center;}
+.our-menu-inner{
+    max-width:1280px;
+    margin:auto;
+    padding:120px 160px;
+}
+.our{
+  width: 352px;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  flex-shrink: 0;
+  
+}
+.headline2{
+    font-size: 80px;
+    color: #9F0908;
+    margin-bottom: 120px;
+    font-family: 'Raleway', sans-serif;
+    text-align: center;
+    margin-bottom: 64px;
+            
+}
+.headline3{
+    font-size: 80px;
+    color: #9F0908;
+    margin-bottom: 120px;
+    font-family: 'Raleway', sans-serif;
+    text-align: center;
+}
+.headline4{
+    font-size: 80px;
+    color: #9F0908;
+    margin-bottom: 120px;
+    font-family: 'Raleway', sans-serif;
+    text-align: center;
+}
+.menu-item{
+    display: flex;
+    align-items: center;
+    margin-top: 0%;
+    gap: 120px;
+}
+.menu-item + .menu-item,
+.menu-item1 + .menu-item,
+.menu-item + .menu-item1{
+   margin-top:80px;
+}
+.menu-item1 {
+    flex-direction: row-reverse;
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+.menu-text {
+    text-align: left;
+    max-width:400px;
+    width: 100%;
+    
+}
+.noodle{
+    font-family: 'Economica', sans-serif;
+    font-size: 56px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    
+}
+.broth {
+    font-family: 'Raleway', sans-serif;
+    font-size: 24px;
+    font-weight:bold;
+    margin-bottom: 8px;
+    color: #675E54;
+    display: flex;
+    justify-content: space-between;
+}
+.location{
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 24px 0 24px;
+    max-width: 1280px;
+    margin: auto;
+    text-align: center;
+}
+.location h2 {
+    font-size: 80px;
+    color: #9F0908;
+    font-family: 'Raleway', sans-serif;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.location span {
+    font-family: 'Raleway', sans-serif;
+    font-size: 24px;
+}
+.address{
+    margin-bottom: 64px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-direction: row;
+    justify-content: center;
+}
+.address img {
+    width: 24px;
+    height: 24px;
+     
+   
+
+}
+.google-maps{
+    height: 450px;
+    width: 100%;
+}
+.sakura{
+    background-color: #0A141E;
+    min-height: 144px;
+    height: auto;
+    padding: 0 160px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.sekura-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 8px;
+}
+.footer{
+    height: 44px;
+
+}
+.footer-small-logo{
+    display:none;
+    height:32px;
+}
+
+.tripadvisor{
+    height: 40px;
+    width: 40px;
+
+}
+.facebook{
+    height: 40px;
+    width: 40px;
+
+}
+.instagram{ 
+    height: 40px;
+    width: 40px;
+}
+
+.medien_logo{
+    display: flex;
+    gap: 24px;
+    margin-left: 32px;
+}
+/*TABLET VERSION*/
+@media (max-width:1280px) and (min-width:768px){
+
+.headline{
+    font-size:72px;
+}
+.headline2,
+.headline3,
+.headline4{
+   font-size:64px;
+   white-space: nowrap;
+}
+.our-menu,
+.location,
+.sakura{
+    padding:80px 24px;
+}
+.order-steps{
+    gap: 96px;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.step img{
+    width:112px;
+}
+
+.step h3{
+    font-size:32px;
+}
+.menu-item,
+.menu-item1{
+    gap:40px;
+    margin-top:40px;
+}
+
+.our{
+    width:352px;
+    height:352px;
+}
+
+.noodle{
+    font-size:32px;
+}
+
+.broth{
+    font-size:24px;
+}
+.hero1 {
+  font-size: 20px;
+    
+}
+.menu a {
+    font-size: 20px;
+    
+}
+.location h2 {
+    font-size: 64px;
+}
+.location span {
+    font-size: 20px;
+}
+.menlog {
+    height: 112px;
+}
+.our-menu-inner{
+    padding: 80px 24px;
+}
+}
+/*MOBILE VERSION*/
+@media (max-width:767px){
+body{
+    overflow-x:hidden;
+}
+
+
+img{
+    max-width:100%;
+    height:auto;
+}
+.menu a:not(.phone-btn){
+    display:none;
+}
+.logo{
+    width:40px;
+    height:40px;
+}
+.phone-btn{
+    font-size:16px;
+    padding:6px 12px;
+}
+.headline{
+    font-size: clamp(28px, 10vw, 44px);
+    white-space: nowrap;
+}
+.hero1{
+    font-size:16px;
+    white-space: nowrap;
+}
+.our-menu,
+.location{
+    padding:72px 16px 40px 16px;
+}
+.headline2 { font-size: clamp(36px, 7vw, 40px);
+    white-space: nowrap; text-align:center;}
+.headline3,
+.headline4{
+    font-size:40px;
+}
+.order-steps{
+    flex-direction:column;
+    align-items:center;
+    gap:32px;
+}
+.step img{
+    width:112px;
+}
+.step h3{
+    font-size:32px;
+}
+.menu-item,
+.menu-item1{
+    flex-direction:column;
+    gap:16px;
+    margin-top:32px;
+    align-items: center;
+}
+.our{
+    width:100%;
+    max-width:343px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.menu-text{
+    width:100%;
+    word-break:break-word;
+}
+.noodle{
+    font-size:32px;
+}
+.broth{
+    font-size:24px;
+}
+.location h2 {
+    font-size: 40px;}
+.location span{
+    font-size:16px;
+}
+.sakura{
+   height: 86px; 
+    justify-content:space-between;
+    align-items:center;
+    padding:0 16px;
+}
+.footer{
+    height: 32px; 
+}
+.tripadvisor,
+.facebook,
+.instagram{
+    width:32px;
+    height:32px;
+}
+.menu a{
+    font-size: 16px;}
+.menlog{
+    padding:16px;
+    width: 100%;
+}
+.medien_logo{
+    gap:12px;
+}
+.our-menu-inner{
+    padding:40px 16px;
+}
+.address{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 8px;
+    max-width: 320px;
+}
+.location{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.address span{
+    text-align: center;
+}
+@media (max-width:320px){
+.footer{
+      display:none;
+}
+.footer-small-logo{
+      display:block; height: 40px;
+}
+.sakura{
+    height: 86px; 
+    padding: 0 16px; 
+    justify-content:space-between; 
+    align-items: center;
+}
+}
+}
